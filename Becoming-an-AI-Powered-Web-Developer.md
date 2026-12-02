@@ -1,4 +1,6 @@
-# LATIHAN 1
+# LATIHAN 1 & 2
+
+## Tugas 1
 
 ### 1. Pemahaman Language & Framework
 1. Apa perbedaan Programming Language dan Framework? Jelaskan menggunakan analogi sederhana yang kamu buat sendiri.
@@ -89,3 +91,39 @@ Framework : Kerangka yang siap dipakai untuk mempermudah development dalam memba
 
 ### 5. Hal yang Masih Membingungkan
 - tools back-end 
+
+## Tugas 2
+🎯 Tugas (Latihan Playbook)
+
+Tulis versimu sendiri:
+
+1. Tujuan karier: 1-2 kalimat.
+2. Tools AI: pilih 3 tool/sumber dan tulis untuk tugas apa masing-masing (boleh dari kategori Bagian B).
+3. Aturan main: minimal 4 aturan dengan kata-katamu sendiri.
+4. 5 prompt belajar: tulis 5 template prompt untuk situasi berbeda, misalnya: belajar konsep baru, memperbaiki error, minta latihan soal, minta evaluasi jawaban, dan merangkum materi.
+
+Jawab :
+1. Saya ingin menjadi front-end development yang mengunakan AI sebagai Asisten dalam pembentukan tampilan Web , dalam 1 bulan.
+2. Chat assistant : Claude bertugas membantu dalam belajar konsep, tanya jawab serta memberikan tugas/project
+   Code editor AI : GitHub Copilot membantu meberikan saran kode langsung di editor saat mengetik
+   Agentic coding tools : Claude Code membantu mengerjakan tugas coding
+3. - AI memberikan materi
+   - Saya memverifikasi lewat dokumentasi
+   - AI memberikan soal/challenge
+   - Saya menjawab menggunakan bahasa sendiri
+
+4. - Saya sedang mempelajari konsep tentang LLM, bantu saya dalam memahami konsep dan cara kerja dari LLM , ikuti metode pembelajaran berikut : 1. jelaskan materi ,2. gunakan kalimat yang mudah dipahami pemula disertai contoh dan analogi sederhana 3. Jelaskan secara bertahap 4. diakhir pembelajaran berikan soal/quiz dalam menguji kopetensi.
+     
+- Saya telah mempelajari tentang kode if else, bantu saya dalam mendalami pemahaman kode if else, berikan saya 3 latihan project mulai dari level yang mudah, menengah dan susah. Disetiap akhir Latihan berikan koreksi pada kode yang saya tulis disertai dengan penjelasannya.
+  
+- Saya telah mempelajari tentang pengulangan, berikan saya rangkuman materi pengulangan yang telah kamu jelaskan.
+  
+- Berperilakulah sebagai mentor dan senior full-stack web development, hari ini saya mempelajari tentang peran AI dalam membantu seorang web development, berikan saya evaluasi tentang pembelajaran hari ini, berfokulah pada pembangunan pola fikir seorang full-stack web development.
+  
+- Berperilakulah sebagai mentor dan senior full-stack web development, bantu saya dalam memperbaiki kode berikut: 
+
+document.querySelector("#simpan").addEventListener("click", simpanData);
+
+terdapat error sebagai berikut : Cannot read properties of null
+
+jangan langsung berikan kode yang benar, pertama bantu saya terlibat dalam memahami kenapa kode tersebut bisa error setelah itu jelaskan mengunakan kalimat yang mudah dipahami untuk pemula
