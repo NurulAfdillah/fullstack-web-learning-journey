@@ -1,0 +1,98 @@
+###Soal Materi : Cara kerja web (browser rendering basics, client-server sederhana).
+##Soal 1 (mudah). Jelaskan perbedaan klien dan server. Beri satu contoh nyata masing-masing, dan sebutkan siapa yang disebut pengguna.
+
+##Soal 2 (mudah). Apa fungsi DNS? Apa yang akan terjadi jika DNS tidak ada, dan kita hanya bisa membuka situs lewat alamat angka?
+
+##Soal 3 (sedang). Sebutkan empat langkah rendering yang dilakukan browser setelah menerima HTML dan CSS, urut dari awal sampai akhir. Untuk tiap langkah, jelaskan kenapa langkah itu harus datang sebelum langkah sesudahnya.
+
+##Soal 4 (sulit). Kamu membuka contoh.com/blog/halo, lalu muncul status 404. Temanmu bilang, "Wah, servernya rusak." Apakah dia benar? Jelaskan dan bandingkan dengan situasi saat muncul status 500. Siapa yang sebaiknya memperbaiki di masing-masing kasus?
+
+##Soal 5 (sangat sulit, studi kasus). Kamu membuat situs toko online sederhana. Pengguna membuka halaman detail produk, dan halaman itu menampilkan nama, harga, dan foto produk yang tersimpan di database.
+
+Jawaban:
+1. Klien : memberikan permintaan dan menampilkan hasil permintaan yang telah di proses dan direspon oleh server contohnya ialah browser chrome. Server : ialah yang menerima permintaaan klien, memproses dan merespon pemintaan kalau untuk contohnya saya belum tau.
+2. Domain Name System bertujuan mengubah domain atau alamat sebuah link seperti claude.ai menjadi sebuah angka-angka yang unik atau bisa disebut IP. kalau DNS tiada maka ketika kita ingin mengunjungi sebuah situs harus menggunakan IP dan ini akan mempersulit manusia krn manusia sulit dalam menghafal sebuah angka.
+3. pertama HTML diubah jadi DOM , digabungkan CSS, Layout, dan paint
+4. Salah, kalau status 404 berarti permintaannya tidak dapat ditemukan maka yang harus diperbaiki permintaannya , kalau status 500 maka servernya bermasalah dimana servernya dapat menerima tapi gagal dalam memproses maka yang harus diperbaiki ialah servernya, tapi saya belum tau bagaimana cara memperbaiki server.
+5. Pengguna mengetik alamat dibrowser lalu krn computer tidak tau domain/alamat yang di ketik maka DNS akan mengubah alamat tersebut menjadi IP lalu di kirim ke server, server menerima dan memproses setelah itu mengirim kembali ke browser dalam bentuk paket atau potongan-potongan kecil dan browser menampilkan hasil.
+
+###Soal Materi : Struktur dokumen HTML & Element dasar HTML & menulis konten dengan HTML
+##Soal 1 (mudah). 
+Sebutkan bagian-bagian kerangka dasar dokumen HTML (<!DOCTYPE>, <html>, <head>, <body>). Untuk tiap bagian, jelaskan fungsinya dengan kata-katamu sendiri. Pakai analogi sendiri kalau bisa.
+
+##Soal 2 (mudah). 
+Di dalam <head> ada <title>. Di bagian halaman mana teks <title> itu tampil, dan kenapa teks itu tidak tampil di dalam isi halaman?
+
+##Soal 3 (sedang). 
+Temanmu menulis kode ini:
+
+html
+<h1>Resep Nasi Goreng</h1>
+<h4>Bahan-bahan</h4>
+<ol>
+  <li>Nasi</li>
+  <li>Telur</li>
+  <li>Bawang</li>
+</ol>
+
+Menurutmu, ada dua hal yang kurang tepat. Sebutkan keduanya, jelaskan kenapa itu kurang tepat, dan tulis versi perbaikannya. (Petunjuk: ingat soal urutan tingkat heading dan perbedaan <ul> dan <ol>.)
+
+##Soal 4 (sulit). 
+Temanmu bertanya: "Kenapa harus pakai <header>, <main>, dan <footer>? Kan semuanya bisa dibungkus <div> saja, tampilannya sama." Jawab pertanyaan itu, dengan alasan yang meyakinkan. Beri contoh siapa atau apa yang diuntungkan oleh pilihan elemen yang bermakna.
+
+##Soal 5 (sangat sulit, studi kasus). 
+Kamu diminta membuat halaman detail produk untuk toko buah (namamu "Fresh Fruit Web"). Halaman itu menampilkan:
+
+nama buah,
+harga,
+tanggal panen,
+deskripsi dua paragraf,
+daftar manfaat buah (tidak berurutan),
+satu gambar buah.
+
+Tulis kerangka HTML lengkapnya (dari <!DOCTYPE> sampai </html>) dan pilih elemen yang tepat untuk tiap bagian. Lalu jawab dua pertanyaan:
+
+Bagian mana yang cetakan dan bagian mana yang isi dari database?
+
+Jawaban :
+jawab :
+1. <!DOCTYPE> : memberi tau browser ini document terbaru analoginya : sampul, <html> memberi tau bahwa ini merupakan isi yang akan tampilkan browser analogi nya buku itu sendiri, <head> bagian atas yang akan tampil sebagai judul untuk web analoginya judul buku , <body> bagian yang akan tampil di layar analoginya ialah isi buku
+
+2. nama dari document tersebut akan tampil di atas layar browser
+
+3.Tag h4 langsung diberikan setelah h1 ini salah krn merusak struktur document, jadi alangkah lebih baik ganti ke h2 sebagai subtopik dan tag ol di ganti ke ul krn yang dijelaskan hanyalah bahan-bahannya jadi tidak perlu urutan nomor.
+
+4. Krn setiap tag itu memiliki fungsinya masing-masing dan agar browser bisa membedakan mana header , main dan footer dalam document
+
+5.
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh Fruit Web</title>
+</head>
+<body>
+    <p>Pisang</p>
+    <p>Rp 30.000</p>
+    <time datetime="7-12-2016">7 Desember 2016</time>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sed a unde nemo expedita?</p>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolorem tempore, alias id doloribus saepe omnis.</p>
+    <ul>
+        <li>manfaat 1</li>
+        <li>manfaat 2</li>
+        <li>manfaat 3</li>
+        <li>manfaat 4</li>
+    </ul>
+    <img src="Screenshot 2026-12-04 210834.png" alt="gambarPisang">
+</body>
+</html>
+
+Yang cetakan : tag html yang ada dalam document
+Yang isi dari database : isi yang ada tag termaksud src gambar
+
+knp alt penting krn Ketika gambar gagal di proses maka yang akan tampil ialah alt nya yang memberi tau pada user bahwa apa gambar tersebut.
+Untuk gambar, kenapa atribut alt itu penting?
+
+Evaluasi :
+Prioritas diperbaiki: kebiasaan mengecek ulang kode sendiri sebelum dikirim. Beberapa kesalahan tadi (judul pakai <p>, format tanggal) bisa ketemu kalau kamu membaca ulang sambil bertanya "elemen ini maknanya apa?".
