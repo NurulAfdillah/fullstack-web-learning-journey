@@ -1,4 +1,6 @@
-###Soal Materi : Cara kerja web (browser rendering basics, client-server sederhana).
+### HTML Foundation & Content Thinking (1/2)
+
+##Soal Materi : Cara kerja web (browser rendering basics, client-server sederhana).
 ##Soal 1 (mudah). Jelaskan perbedaan klien dan server. Beri satu contoh nyata masing-masing, dan sebutkan siapa yang disebut pengguna.
 
 ##Soal 2 (mudah). Apa fungsi DNS? Apa yang akan terjadi jika DNS tidak ada, dan kita hanya bisa membuka situs lewat alamat angka?
@@ -96,3 +98,58 @@ Untuk gambar, kenapa atribut alt itu penting?
 
 Evaluasi :
 Prioritas diperbaiki: kebiasaan mengecek ulang kode sendiri sebelum dikirim. Beberapa kesalahan tadi (judul pakai <p>, format tanggal) bisa ketemu kalau kamu membaca ulang sambil bertanya "elemen ini maknanya apa?".
+
+
+### HTML Foundation & Content Thinking (2/2)
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- SEO dasar -->
+    <title>St. Nurul Afdillah | Portfolio</title>
+    <meta name="description" content="Portfolio St.Nurul Afdillah: biodata diri, hobi, dan pendidikan terakhir">
+</head>
+<body>
+    <header>
+        <img src="img/myNEWLogo.png" alt="Logo pribadi St.Nurul Afdillah" width="200" height="200">
+        <h1>Portfolio St. Nurul Afdillah</h1>  
+    </header>
+    <main>
+        <section aria-labelledby="judul-biodata">
+            <h2 id="judul-biodata">Biodata diri</h2>
+            <dl>
+                <dt>Nama</dt>
+                <dd>St. Nurul Afdillah</dd>
+                <dt>Kota</dt>
+                <dd>New York</dd>
+                <dt>Alamat</dt>
+                <dd>Jl. Raya No. 123</dd>
+            </dl>
+        </section>
+        <section aria-labelledby="Hobi-biodata">
+            <h2 id="hobi-biodata">Hobi</h2>
+            <ul>
+                <li>Membaca buku</li>
+                <li>Menonton YouTube</li>
+                <li>Olahraga</li>
+            </ul>
+        </section>
+
+        <section aria-labelledby="Pendidikan-biodata">
+            <h2 id="Pendidikan-biodata">Pendidikan</h2>
+            <p>Pendidikan terakhir saya ialah SMA</p>
+        </section>
+    </main>
+
+    <footer>
+        <p><small>Copyright &copy; 2026 St.Nurul Afdillah, hak cipta dilindungi</small></p>
+    </footer>
+</body>
+</html>
+
+Telah dipelajari  hari ini : 7/12/2026
+1. Element , tag ,atribut , Nesting , void Element dan SEO dasar
+2. Pembuatan struktur web mengunakan tag : header, main, footer, img, p, h2, h1, ul, section, dl,dt dan dd
+3. Membandingkan buatan web manual (buatan sendiri) dengan buatan AI
