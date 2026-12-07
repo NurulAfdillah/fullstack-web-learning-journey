@@ -1,0 +1,50 @@
+7/12/2026
+##Tugas 1
+
+1. Apa beda code editor dan IDE? VS Code termasuk yang mana?
+2. Apa itu terminal, dan apa keuntungannya dibanding klik mouse?
+3. Apa itu workspace di VS Code?
+4. Kenapa satu proyek sebaiknya punya struktur folder yang rapi?
+5. Apa itu PATH, dan kenapa perintah code --version bisa berjalan dari folder mana pun?
+
+Jawaban :
+1. Code editor itu hanya bisa untuk menuliskan kode, salah satu contoh code editor ialah VS code sedangkan IDE digunakan bukan hanya bisa menulis sebuah kode tapi memiliki terminal , debugg , jadi IDE itu menyiapkan tools yang lengkap untuk devlopment
+
+2. Terminal digunakan untuk memberikan perintah langsung ke komputer , mempermudah dan mempercepat pekerjaan development krn perintah yang diberikan dapat disimpan dan dipakai berulang-ulang dan ini merupakan hal yang tidak bisa dilakukan dengan mouse. 
+
+3. Workspace ialah tempat kerja yang dapat membuka beberapa folder sebagai satu project & tempat mengetik sebuah sintax untuk sebuah file.
+
+5. Daftar folder yang di cek ketika mengetikan sebuah perintah di terminal.
+
+##Tugas 2 : Gambar struktur folder dari kepala (±15 menit)
+
+Rancang struktur proyek web kecil, lengkap dengan nama folder dan file, misalnya dalam bentuk pohon seperti ini:
+
+nama-proyek/
+├── ...
+
+Tambahkan satu komentar singkat di samping tiap folder dan file tentang fungsinya.
+
+#Jawaban :
+
+Portfolio/         komentar : Nama folder
+├── index.html     komentar : Nama file html yang akan membentuk kerangka website
+├── style.css      komentar : Nama file css yang akan memberikan style pada website
+├── script.js      komentar : Nama file js yang akan membuat web lebih interaktif
+├── README.md      komentar : digunakan untuk menjelaskan project
+
+##Tugas 3: Tulis 5 perintah terminal yang di ingat. Tulis perintah dan fungsinya!
+
+#jawaban :
+clear : untuk membersihkan terminal.
+
+### Catatan 
+
+## 3 poin yang saya pahami
+1. Kode Editor
+2. IDE
+3. Devtools : elements and console
+
+## Yang masih membingungkan
+- Devtools : Network
+- Beberapa perintah terminal : ls, cp dan mv
