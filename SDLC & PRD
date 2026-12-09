@@ -1,0 +1,19 @@
+##Bagian A. Gambar alur Waterfall vs Agile
+
+#WATERFALL
+[ Persyaratan ] → [ Desain ] → [ Implementasi ] → [ verifikasi ] → [ penyebaran ]
+Produk pertama bisa dilihat: saat penyebaran
+
+#AGILE
+Sprint 1: [Plan] → [Build] → [Test] → [Review/Deploy]─┐
+Sprint 2: [Plan] → [Build] → [Test] → [Review/Deploy]─┤ diulang
+Produk pertama bisa dilihat: tiap satu sprint
+
+##Bagian B. 5 user story untuk web portofolio
+#Format: Sebagai [siapa], saya ingin [apa], supaya [manfaat].
+
+1. Sebagai recruiter, saya ingin melihat daftar project beserta deskripsi singkat dan link-nya, supaya saya cepat menilai kemampuan pemilik portofolio.
+2. Sebagai recruiter, saya ingin mengunduh CV dari halaman utama, supaya saya bisa menyimpannya untuk proses seleksi.
+3. Sebagai pengunjung, saya ingin membuka website dengan nyaman di HP, supaya saya bisa melihatnya dari mana saja.
+4. Sebagai calon klien, saya ingin mengirim pesan lewat form kontak, supaya saya bisa menghubungi pemilik tanpa membuka email sendiri.
+5. Sebagai pemilik portofolio, saya ingin menambah project baru dengan mudah, supaya portofolio selalu mutakhir.
