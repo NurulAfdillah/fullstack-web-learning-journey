@@ -1,0 +1,27 @@
+Prompt 1 :
+Buatkan saya portfolio dengan desain yang bagus!
+
+Prompt 2 :
+Buatkan saya portfolio, dengan 3 fitur : home, projects, dan contact
+
+Prompt 3 :
+Jadilah senior full-stack web development yang dapat membuat portfolio yang sesuai dengan kebutuhan saya dan berfokus pada pengunjung yang akan melihat portfolio (rekruter, hrd dan umkm)
+
+Seorang yang baru memulai karir di dunia web development, skill : HTML, CSS , TailwindCSS dan JavaScript. Belum memiliki pengalaman kerja dibidang Web development dan belum pernah kerja sama sekali. Memiliki sertifikat pelatihan HTML,CSS dan JS
+
+Fitur yang dibutuhkan :
+1. Home
+2. Aboutme
+3. Projects
+4. contact
+5. button download CV
+6. Footer
+
+Jika ada yang masih harus didetailkan tanyakan dulu pada saya jangan langsung membuatkan kode, jangan membuat fitur diluar yang saya informasikan. Berikan 3 pilihan gambar desain sesuai dengan desain yang saya mau, jangan memberikan gambar desain yang tidak sesuai dengan perintah
+
+Memiliki desain bernuansa ungu hitam yang modern dan elegan, isi teks pada fitur yang sesuai dengan target pengunjung, responsive pada mobile, tablet dan laptop, memiliki performa yang cepat, memperhatikan aksesibilitas, keamanan dasar dan SEO  dasar . Memiliki kode yang mudah untuk dirawat.
+
+#Rangkuman 3 poin :
+1. PRD : merupakan Document yang menjelaskan product apa yang ingin di bangun, untuk siapa, kenapa dan memiliki standar hasil product yang jelas
+2. Prompt : Sebuah perintah yang diberikan user
+3. Context engineering : memilih dan menyusunn semua informasi yang akan di lihat AI seperti kode yang sudah ada, struktur data & aturan desain 
