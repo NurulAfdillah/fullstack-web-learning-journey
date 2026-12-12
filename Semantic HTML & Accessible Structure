@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog Belajar Web</title>
+</head>
+<body>
+
+  <header class="atas">
+    <h1 class="judul-situs">Blog Belajar Web</h1>
+    <nav class="menu">
+      <a href="#">Beranda</a>
+      <a href="#">Artikel</a>
+      <a href="#">Tentang</a>
+    </nav>
+  </header>
+
+  <container class="wadah">
+    <main class="isi">
+      <div class="kartu">
+        <h2 class="judul-kartu">Apa itu HTML Semantik?</h2>
+        <date>Ditulis pada 14 Desember 2026</date>
+        <p>HTML semantik berarti memilih elemen berdasarkan makna, bukan tampilan.</p>
+      </div>
+
+      <div class="kartu">
+        <h2 class="judul-kartu">Kenapa Struktur Dulu, CSS Belakangan?</h2>
+        <date>Ditulis pada 12 Desember 2026</date>
+        <p>Struktur adalah kerangka. CSS hanyalah cat di atasnya.</p>
+      </div>
+
+      <form class="form-daftar">
+        <h2 class="judul-kartu">Berlangganan Newsletter</h2>
+
+        <label for="name">Nama</label>
+        <input type="text" name="name" id="name"></input>
+
+        <label for="email">Email</label>
+        <input type="email" name="email" id="email"></input>
+
+        <button class="tombol">Daftar</button>
+      </form>
+    </main>
+
+    <div class="samping">
+      <div class="judul-kartu">Artikel Populer</div>
+      <div>Belajar Flexbox</div>
+      <div>Dasar Aksesibilitas</div>
+    </div>
+  </container>
+
+  <footer class="bawah">© 2026 Blog Belajar Web</footer>
+
+</body>
+</html>
